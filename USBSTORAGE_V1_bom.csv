@@ -1,0 +1,7 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+A1,RaspberryPi_Pico_Common_Unspecified,1,RaspberryPi_Pico,
+"C1, C2, C3, C4",C_Disc_D4.3mm_W1.9mm_P5.00mm,4,100nF,
+J1,PinSocket_1x04_P2.54mm_Vertical,1,Conn_01x04_Socket,
+"R1, R2",R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal,2,4.7k,
+SW1,SW_PUSH_6mm,1,SW_Push,
+"U1, U2, U3, U4",24LC512-IP,4,24LC512,
